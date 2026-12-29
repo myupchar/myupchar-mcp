@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.myupchar/health",
+  "title": "myUpchar",
+  "description": "Read public myUpchar pages, company facts, and care hubs for citation.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.myupchar.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.myupchar.com/mcp"
+    }
+  ]
+}
